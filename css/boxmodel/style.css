@@ -1,0 +1,38 @@
+/* resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: beige;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    /* border-color: red;
+    border-width: 20px;
+    border-style: solid; */
+
+    border:  20px solid red;
+    /* padding: 20px 0; */
+    /* padding: 20px 40px; */
+    /* padding: 20px 30px 40px ; */
+    /* padding: 20px 30px 40px 50px; */
+
+    /* padding-left: 20px; */
+    /* padding-top: 20px; */
+    /* padding-bottom: 20px; */
+    /* padding-right: 20px; */
+
+    /* margin: 20px; */
+    /* margin: 20px 30px; */
+    /* margin: 20px 30px 40px; */
+    /* margin: 20px 30px 40px 50px; */
+
+    /* margin-top: 20px; */
+    margin: 20px auto;
+
+}

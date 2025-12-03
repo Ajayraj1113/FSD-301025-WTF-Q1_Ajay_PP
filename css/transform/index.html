@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- internal css -->
+    <style>
+      * {
+        margin: 0;
+      }
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .box {
+        background-color: palegreen;
+        width: 200px;
+        height: 200px;
+
+        transition: all 0.7s linear;
+      }
+
+      .box:hover {
+        /* transform: scale(1.2); */
+        /* transform: scaleZ(1.2); */
+        /* transform: perspective(200px) scaleZ(1.2) translateZ(100px); */
+
+        /* transform: rotateX(45deg); */
+        /* transform: rotateZ(2000deg); */
+        /* transform: rotate(-360deg); */
+
+        /* transform: skew(-45deg); */
+
+        /* transform: translate(-100px, -100px); */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+  </body>
+</html>

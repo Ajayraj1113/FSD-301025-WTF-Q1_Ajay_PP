@@ -1,0 +1,31 @@
+.container {
+  /* border: 2px solid crimson; */
+  display: flex;
+  /* flex-direction: row; */
+  /* flex-wrap: wrap; */
+  /* row-gap: 20px;
+    column-gap: 20px; */
+  gap: 20px;
+  height: 95vhpx;
+
+  justify-content: center;
+  align-items: center;
+}
+
+/* .box {
+    border: 2px solid green;
+    padding: 12px;
+} */
+
+.left-section {
+  flex-basis: 40vw;
+  background-color: crimson;
+  height: 400px;
+}
+.right-section {
+  flex-basis: 45vw;
+}
+
+.right-section img {
+  width: 100%;
+}

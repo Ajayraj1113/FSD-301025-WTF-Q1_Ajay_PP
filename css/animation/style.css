@@ -1,0 +1,124 @@
+body {
+  background-color: beige;
+}
+
+.box1 {
+  width: 220px;
+  height: 65px;
+  background-color: blue;
+  border-radius: 5px;
+  position: relative;
+
+  animation-name: leftMovement;
+  animation-duration: 2s;
+  animation-delay: 0.5s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  /* animation-timing-function: cubic-bezier(1,-0.24, 0, 1.29); */
+}
+
+@keyframes leftMovement {
+  from {
+    top: 0;
+    left: 0;
+  }
+
+  to {
+    top: 0;
+    left: 1300px;
+  }
+}
+
+/* @keyframes leftMovement {
+  0% {
+    background-color: red;
+    left: 0px;
+    top: 0px;
+  }
+  25% {
+    background-color: rgb(19, 19, 2);
+    left: 200px;
+    top: 0px;
+  }
+  50% {
+    background-color: blue;
+    left: 200px;
+    top: 200px;
+  }
+  75% {
+    background-color: green;
+    left: 0px;
+    top: 200px;
+  }
+  100% {
+    background-color: red;
+    left: 0px;
+    top: 0px;
+  }
+} */
+
+.ball {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background-color: crimson;
+
+  position: relative;
+  animation-name: rolling;
+  animation-duration: 2s;
+  animation-delay: 0.5s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+}
+
+@keyframes rolling {
+  0% {
+    top: 0;
+    left: 0;
+  }
+  25% {
+    top: 510px;
+    left: 400px;
+  }
+  50% {
+    top: 0px;
+    left: 720px;
+  }
+  75% {
+    top: 510px;
+    left: 1050px;
+  }
+  100% {
+    top: 0px;
+    left: 1360px;
+  }
+}
+
+.box2 {
+  width: 220px;
+  height: 65px;
+  background-color: blue;
+  border-radius: 5px;
+  position: relative;
+
+  animation-name: leftMovement2;
+  animation-duration: 2s;
+  animation-delay: 0.5s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+}
+
+@keyframes leftMovement2 {
+  from {
+    top: 510px;
+    left: 0;
+  }
+
+  to {
+    top: 510px;
+    left: 1300px;
+  }
+}
